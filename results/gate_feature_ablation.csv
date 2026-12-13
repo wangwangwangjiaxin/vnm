@@ -1,0 +1,15 @@
+strategy,VG,LoResMT,UMMT
+Full Gate,57.81,29.14,39.92
+w/o Margin,56.77,28.14,38.91
+w/o Entropy,56.79,29.10,37.92
+w/o Tail,56.77,27.14,37.90
+w/o Overlap,57.01,29.14,38.91
+w/o Agreement,57.10,29.13,37.83
+Only Margin,56.66,28.78,37.19
+Only Entropy,57.05,28.81,38.32
+Only Tail,56.73,29.06,38.57
+Only Overlap,56.69,28.10,37.69
+Only Agreement,56.72,28.12,38.86
+Random Gate,56.75,28.13,37.92
+Always-Keep,56.85,29.01,39.08
+Always-Remove,56.65,28.71,39.10

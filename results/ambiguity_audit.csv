@@ -1,0 +1,5 @@
+judge,alignment,disambiguation
+Human A,239 (79.67%),5 (1.67%)
+Human B,226 (75.33%),1 (0.33%)
+GPT,282 (94.00%),65 (21.67%)
+Final adjudication,--,78 (26.00%)

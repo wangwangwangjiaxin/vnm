@@ -1,0 +1,6 @@
+method,VG,LoResMT,UMMT
+Direct,51.02,24.85,29.63
+Random,51.44,24.74,31.64
+Shuffle,51.44,24.82,31.08
+Image Shuffle,56.20,28.43,34.43
+VISTA,57.81,29.14,39.92

@@ -1,0 +1,13 @@
+{
+  "checkpoint_families": {
+    "COMET": "wmt22-comet-da",
+    "XCOMET": "XCOMET-XL",
+    "COMET-QE": "wmt21-comet-qe-da"
+  },
+  "paired_test_reference_defaults": {
+    "trials": 100000,
+    "seed": 42,
+    "alternative": "two-sided"
+  },
+  "provenance": "Reported checkpoint families and reference test defaults. Exact checkpoint revisions and historical run logs are not included."
+}

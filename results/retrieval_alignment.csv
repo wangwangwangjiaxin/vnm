@@ -1,0 +1,5 @@
+method,Entity,Attribute,Relation,Overall
+Text-RAG,90.00,83.33,83.33,85.56
+Image-RAG,50.00,41.67,16.67,36.11
+Fusion-RAG,90.00,83.33,83.33,85.56
+VISTA,95.00,83.33,83.33,87.22

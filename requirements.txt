@@ -1,0 +1,11 @@
+# Python dependencies; model checkpoints and datasets are obtained separately.
+torch>=2.5.0,<3.0.0
+transformers>=4.57.0,<5.0.0
+accelerate>=1.0.0,<2.0.0
+open_clip_torch>=2.32.0,<4.0.0
+numpy>=1.26.0,<3.0.0
+Pillow>=10.0.0,<13.0.0
+tqdm>=4.66.0,<5.0.0
+sacrebleu>=2.4.0,<3.0.0
+unbabel-comet>=2.2.6,<3.0.0
+matplotlib>=3.8.0,<4.0.0

@@ -1,0 +1,22 @@
+{
+  "translation_backbone": "Qwen3-32B",
+  "image_description_model": "Qwen3-VL-8B-Instruct",
+  "retrieval_encoder": "OpenCLIP ViT-H-14",
+  "retrieval_pretrained_tag": "laion2b_s32b_b79k",
+  "reranker": "COMET-QE",
+  "retrieval_pool_size": 200,
+  "filtered_pool_size": 20,
+  "neighbor_k": 4,
+  "fusion_alpha": 0.9,
+  "gate_strictness": 0.2,
+  "gate_tau": 0.02,
+  "max_input_tokens": 512,
+  "max_output_tokens": 128,
+  "decoding": "greedy",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "random_seed": 42,
+  "calibration_split": "VG dev",
+  "test_tuning": false,
+  "duplicate_jaccard_threshold": 0.85
+}

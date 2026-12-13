@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+title: "VISTA: Visual Information Selection through Trust Assessment for Low-Resource Vision-Grounded Language Generation"
+version: 1.1.0
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Jiaxin
+  - family-names: Maimaiti
+    given-names: Mieradilijiang
+  - family-names: Li
+    given-names: Zhexin
+  - family-names: Hou
+    given-names: Shuoshuo
+  - family-names: Zhang
+    given-names: Shibo
+  - family-names: Chen
+    given-names: Yi
+  - family-names: Lan
+    given-names: Zhibin
+  - family-names: Liu
+    given-names: Yang
+  - family-names: Silamu
+    given-names: Wushouer
